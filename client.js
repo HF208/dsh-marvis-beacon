@@ -9,7 +9,7 @@
  * 注入的样式表 —— 内联样式写不了 `:hover`，硬写会得到一堆没有反馈的死按钮。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-marvis-beacon',
+  id: 'dsh-marvis-beacon',
   factory(require) {
     var React = require('react');
     var h = React.createElement;
@@ -779,7 +779,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      name: '@local/dsh-marvis-beacon',
+      name: 'dsh-marvis-beacon',
       inject: ['slots'],
       apply: function (ctx) {
         ctx.slots.inject('sidebar.panellist', function () {

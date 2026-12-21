@@ -1,4 +1,4 @@
 - insert:
     - id: marvis-beacon
-      name: '@local/dsh-marvis-beacon'
+      name: 'dsh-marvis-beacon'
       config: {}
