@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-marvis-beacon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "腾讯 Marvis 独立接入（Beacon uskey 版）：用真 uskey 签票据修复 4100404，附账号管理与扫码登录面板。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=24.0.0",
+    "dsh": ">=0.3.0-rc.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "^1.9.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

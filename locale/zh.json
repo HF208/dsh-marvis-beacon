@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Marvis 账号",
+    "description": "腾讯 Marvis 的独立接入与账号管理：用 Beacon 签发的真 uskey 修复 4100404 风控误报，并提供 QQ / 微信扫码登录、多账号管理与风控探针。"
+  }
+}

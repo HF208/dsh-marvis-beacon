@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Marvis accounts",
+    "description": "Standalone Tencent Marvis integration with account management: signs a real Beacon uskey to fix the 4100404 refusal, and adds QQ and WeChat scan sign-in, multi-account management, and a risk probe."
+  }
+}

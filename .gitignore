@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本地状态（运行期生成，不该进仓库）
+settings.json
+probe.json
+
+# 凭据绝不入库
+*.credentials.yaml
+.env
+.env.*
